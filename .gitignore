@@ -27,3 +27,5 @@ signing.properties
 *.log
 .codespaces/
 # icon fix Tue Nov  3 16:14:17 UTC 2026
+audio/
+app/src/main/assets/audio/
