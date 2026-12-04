@@ -73,12 +73,7 @@ class PlayerController(private val context: Context) {
 
     fun play(track: Track, baseUrl: String, resumeMs: Long = 0L) {
         val c = controller ?: return
-        val localFile = FileResolver.localFile(app.audioDir, track.number, track.filename)
-        val uri: Uri = if (localFile.exists() && localFile.length() > 0) {
-            Uri.fromFile(localFile)
-        } else {
-            Uri.parse(FileResolver.remoteUrl(baseUrl, track.filename))
-        }
+        val uri: Uri = Uri.parse("asset:///audio/${track.filename}")
         c.setMediaItem(MediaItem.fromUri(uri))
         c.prepare()
         if (resumeMs > 0) c.seekTo(resumeMs)

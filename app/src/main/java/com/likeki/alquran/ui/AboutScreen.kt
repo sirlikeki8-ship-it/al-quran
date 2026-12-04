@@ -63,14 +63,14 @@ fun AboutScreen(onBack: () -> Unit) {
             ) {
                 Image(
                     painter = painterResource(R.drawable.owner_photo),
-                    contentDescription = "Mohamadu Nurudini Taahir",
+                    contentDescription = "Mohamadu Nurudini Ranedzefonyuy",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize()
                 )
             }
             Spacer(Modifier.height(16.dp))
             Text(
-                "Mohamadu Nurudini Taahir",
+                "Mohamadu Nurudini Ranedzefonyuy",
                 fontSize = 22.sp,
                 fontWeight = FontWeight.SemiBold,
                 textAlign = TextAlign.Center
@@ -86,7 +86,7 @@ fun AboutScreen(onBack: () -> Unit) {
             HorizontalDivider()
             Spacer(Modifier.height(20.dp))
 
-            InfoLine("Application", "AL QURAN")
+            InfoLine("Application", "Al Quran by Muhamadu Nuru")
             InfoLine("Version", "1.0.0")
             InfoLine("Package", "com.likeki.alquran")
 
@@ -95,7 +95,7 @@ fun AboutScreen(onBack: () -> Unit) {
             Spacer(Modifier.height(20.dp))
 
             Text(
-                "AL QURAN is a simple, respectful audio player for listening to and learning from the Holy Quran. It contains no advertisements, no subscriptions, no in-app purchases, and no tracking.",
+                "Al Quran by Muhamadu Nuru is a simple, respectful audio player for listening to and learning from the Holy Quran. It contains no advertisements, no subscriptions, no in-app purchases, and no tracking.",
                 fontSize = 14.sp,
                 textAlign = TextAlign.Start,
                 lineHeight = 22.sp
@@ -112,7 +112,7 @@ fun AboutScreen(onBack: () -> Unit) {
 
             Spacer(Modifier.height(40.dp))
             Text(
-                "— Mohamadu Nurudini Taahir",
+                "— Mohamadu Nurudini Ranedzefonyuy",
                 fontSize = 13.sp,
                 color = MaterialTheme.colorScheme.primary,
                 fontStyle = FontStyle.Italic,

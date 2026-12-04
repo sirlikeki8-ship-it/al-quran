@@ -76,6 +76,11 @@ class MainActivity : ComponentActivity() {
             if (!granted) notifPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
     }
+    override fun onDestroy() {
+        super.onDestroy()
+        controller.release()
+    }
+
 }
 
 @Composable
@@ -106,7 +111,7 @@ private fun AppRoot(
                 vm.setPlaying(false)
             }
         }
-        onDispose { controller.release() }
+        onDispose { }
     }
 
     Column(Modifier.fillMaxSize()) {
@@ -116,8 +121,7 @@ private fun AppRoot(
                     vm = vm,
                     onPlayPause = {
                         val track = state.currentTrack ?: return@PlayerScreen
-                        if (!state.isPlaying) controller.play(track, state.playlist.baseUrl)
-                        else controller.playPause()
+                        controller.playPause()
                     },
                     onNext = {
                         val next = nextIndex(state.currentIndex, state.repeatMode, state.shuffle, state.playlist.tracks.size)

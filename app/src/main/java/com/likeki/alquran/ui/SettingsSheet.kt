@@ -17,23 +17,25 @@ fun SettingsSheet(onDismiss: () -> Unit) {
                 .fillMaxWidth()
                 .padding(horizontal = 24.dp, vertical = 8.dp)
         ) {
-            Text("About AL QURAN", fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
+            Text("About Al Quran", fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.height(12.dp))
             Text("A simple Quran audio player for listening and learning.")
             Spacer(Modifier.height(16.dp))
             Divider()
             Spacer(Modifier.height(16.dp))
-            LabeledValue("Owner", "Mohamadu Nurudini Taahir")
-            LabeledValue("Version", "1.0.0")
-            LabeledValue("Package", "com.likeki.alquran")
+            LabeledValue("Owner", "Mohamadu Nurudini Ranedzefonyuy")
+            LabeledValue("Version", "1.2.0")
+            // package hidden from end users
             Spacer(Modifier.height(16.dp))
             Divider()
             Spacer(Modifier.height(16.dp))
             Text("Privacy", fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.height(6.dp))
             Text(
-                "AL QURAN does not collect personal information, does not show ads, and does not track you. Audio is stored on your device after download."
+                "Al Quran by Muhamadu Nuru does not collect personal information, does not show ads, and does not track you. Audio is stored on your device after download."
             )
+            Spacer(Modifier.height(16.dp))
+            Text("Made with ♥ for the Ummah", fontSize = 12.sp, color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.5f), modifier = Modifier.fillMaxWidth(), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
             Spacer(Modifier.height(24.dp))
         }
     }

@@ -34,9 +34,9 @@ fun SettingsScreen(
     val s by vm.state.collectAsState()
     val context = LocalContext.current
     fun shareApp() {
-        val text = "AL QURAN — offline Quran audio by Mohamadu Nurudini Taahir. Download: https://github.com/sirlikeki8-ship-it/al-quran"
+        val text = "Al Quran by Muhamadu Nuru — offline Quran audio by Mohamadu Nurudini Ranedzefonyuy. Download: https://github.com/sirlikeki8-ship-it/al-quran"
         val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-        cm.setPrimaryClip(ClipData.newPlainText("AL QURAN", text))
+        cm.setPrimaryClip(ClipData.newPlainText("Al Quran", text))
         Toast.makeText(context, "Link copied to clipboard", Toast.LENGTH_SHORT).show()
     }
     Scaffold(
@@ -87,13 +87,13 @@ fun SettingsScreen(
 
             Spacer(Modifier.height(8.dp))
             SectionTitle("General")
-            ActionRow("About AL QURAN") { onAbout() }
-            ActionRow("Share AL QURAN") { shareApp() }
+            ActionRow("About Al Quran") { onAbout() }
+            ActionRow("Share Al Quran") { shareApp() }
             ActionRow("Reset all settings") { vm.resetSettings() }
 
             Spacer(Modifier.height(32.dp))
             Text(
-                "Mohamadu Nurudini Taahir",
+                "Mohamadu Nurudini Ranedzefonyuy",
                 fontSize = 12.sp,
                 color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.5f),
                 modifier = Modifier

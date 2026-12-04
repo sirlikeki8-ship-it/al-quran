@@ -14,6 +14,6 @@ data class Track(
 @Serializable
 data class Playlist(
     val version: Int = 1,
-    val baseUrl: String = "",
+    val baseUrl: String = "https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/",
     val tracks: List<Track> = emptyList()
 )
